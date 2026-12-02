@@ -18,6 +18,7 @@ A Django REST API for host-led trivia. Hosts manage sessions, reveal questions, 
 | --- | --- |
 | [RSS Aggregator](https://github.com/elm0hamady/RSS-aggregator) | A Go API and background worker that polls RSS feeds and stores posts in PostgreSQL using sqlc-generated queries. |
 | [Online Store API](https://github.com/elm0hamady/DRFOnlineStoreProject) | Product and order endpoints with JWT authentication, Redis caching, and OpenAPI documentation. |
+| [FastAPI Artist Directory](https://github.com/elm0hamady/FastAPI-Artist-Directory-API) | A FastAPI and Pydantic service for browsing music artists and filtering by genre, album availability, or name. |
 | [Scalable Web App on AWS](https://github.com/elm0hamady/scalable-web-app-aws) | A multi-AZ reference architecture using an Application Load Balancer, EC2 Auto Scaling, and RDS. |
 
 ## Technical toolkit
