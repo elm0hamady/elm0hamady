@@ -41,4 +41,4 @@ A Django REST API for host-led trivia. Hosts manage sessions, reveal questions, 
 - **Testing and code quality** · Unit and integration testing, Django `TestCase`, SOLID principles, service-layer design, and profiling
 - **DevOps and cloud** · Docker, Docker Compose, Git, GitHub Actions for CI/CD, Render, Supabase, Upstash, Vercel
 
-**Certification** · AWS Certified
+**Certification** · AWS Certified Cloud Practitioner; AWS Certified Solutions Architect – Associate
